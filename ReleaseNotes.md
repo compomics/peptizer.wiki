@@ -1,6 +1,4 @@
-## Short summary of changes for each version of Peptizer. (as from version 1.6)
-
-----
+**Short summary of changes for each version of Peptizer. (as from version 1.6)**
 
 ## Changes in Peptizer 1.8.4 (May 23. 2013):
  * fixed bootstrap loader that works with java 1.7 update 25
